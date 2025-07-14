@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog Summariser</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4697/4697260.png" type="image/png">
+</head>
+<body>
+  <div class="container">
+    <h1> Blog Summariser</h1>
+    <textarea id="blogInput" placeholder="Paste your blog or article here..."></textarea>
+    <button onclick="summariseBlog()">Summarise</button>
+
+    <div class="controls">
+      <label>
+        <input type="checkbox" id="useAI" />
+        Use AI (coming soon)
+      </label>
+      <button onclick="clearSummary()">Clear Summary</button>
+    </div>
+
+    <div id="loading" style="display:none;"> Generating summary...</div>
+
+    <h2> Summary</h2>
+    <div id="summaryBox"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
